@@ -22,11 +22,9 @@ public class Fabric {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private long id;
 
-    @Column(name = "nobre")
+    @Column(name = "nombre")
     private String name;
 
-    @Column(name = "precio")
-    private BigDecimal price;
     /*
 
      */
