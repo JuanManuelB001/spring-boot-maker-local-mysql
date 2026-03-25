@@ -15,7 +15,7 @@ public interface IProductDAO {
 
     List<Product> findPriceByRange(BigDecimal minPrice, BigDecimal maxPrice);
 
-    void save(Long id);
+    void save(Product product);
 
     void deleteById(Long id);
 
